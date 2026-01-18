@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sum App by Shruti</title>
+<style>
+
+*{
+
+    font-size: 50px;
+    text-align: center;
+}
+body{
+
+    background-color:lightsalmon;
+}
+
+.btn{
+width: 25%; margin-left:5%;border-radius: 30px;
+
+}
+
+.btn:hover{
+    background-color: red;
+    color:white;
+}
+</style>
+
+
+
+</head>
+<body>
+<h1>Sum App</h1>
+<form onsubmit="find()">
+    <input type="number" step="any" id="num" placeholder="enter integer no"/>
+<br/><br/>
+
+<input type="submit" value="M1"/>
+<input type="submit" value="M2"/>
+<input type="submit" value="M3"/>
+
+</form>
+<h2 id="msg"></h2>
+
+<script>
+
+function find()
+{
+event.preventDefault();
+let num=document.getElementById("num");
+
+let btn=document.activeElement.value;
+let msg=document.getElementById("msg");
+
+if(num.value==="")
+{
+alert("please enter the integer no");
+msg.innerHTML="";
+num1.focus();
+return;
+
+}
+
+
+
+let n = parseFloat(num.value);
+
+
+if(btn==="M1")
+{
+   let i = 1;
+  let s=0;
+ while (i <= n)
+ {  
+s=s+i;
+i++;
+}
+msg.innerHTML="M1-->" + s;
+
+}
+
+else if(btn==="M2")
+{
+   let i = 1;
+  let s=0;
+ do
+ {  
+s=s+i;
+i++;
+} while (i <= n);
+msg.innerHTML="M2-->" + s;
+
+
+
+
+}
+
+else if(btn==="M3")
+{
+    let s=0;
+    for(let i=1;i<=n;i++)
+{
+
+s=s+i;
+
+
+}
+msg.innerHTML="M3-->" + s;
+
+
+
+}
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+</script>
+
+
+
+
+
+
+
+
+
+
+    
+</body>
+</html>
